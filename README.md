@@ -1,6 +1,6 @@
 # Amirali Daneshvar - Portfolio Website
 
-This is my personal portfolio website showcasing my skills, projects, and experience as a Creative Developer and Computer Engineering student.
+This is my personal portfolio website showcasing my skills, projects, and experience as a Creative Developer and a Computer Engineer.
 
 ## 🔴 Live Website
 Visit: [https://mehrandittor.com.tr/]
