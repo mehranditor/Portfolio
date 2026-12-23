@@ -2159,7 +2159,7 @@ h2 {
     border-top: 1px solid var(--border-color);
 }
 
-/* MEHRANDITTOR V2.1 BETA R2.1 — minimalist hero */
+/* MEHRANDITTOR V2.1 BETA R2.2 — minimalist hero */
 #home .hero-content {
     display: flex !important;
     flex-direction: column !important;
@@ -2188,9 +2188,9 @@ h2 {
 }
 #home .md-professional-title {
     font-family: 'Inter', sans-serif !important;
-    font-size: 14px !important;
-    font-weight: 500 !important;
-    letter-spacing: 4.5px !important;
+    font-size: 30px !important;
+    font-weight: 400 !important;
+    letter-spacing: 4px !important;
     color: #b9b9b9 !important;
     line-height: 1.6 !important;
     text-transform: uppercase;
@@ -2269,8 +2269,8 @@ h2 {
         margin-bottom: 20px !important;
     }
     #home .md-professional-title {
-        font-size: 14px !important;
-        letter-spacing: 4.5px !important;
+        font-size: clamp(18px, 5vw, 24px) !important;
+        letter-spacing: 2.5px !important;
     }
     #home .md-specialization { max-width: 340px; letter-spacing: 1px; }
     #home .md-hero-divider { margin: 20px auto; }
@@ -2281,4 +2281,23 @@ h2 {
         padding: 15px 20px !important;
     }
 }
-/* END — MEHRANDITTOR V2.1 BETA R2.1 */
+/* END — MEHRANDITTOR V2.1 BETA R2.2 */
+
+/* R2.2 — contain decorative and carousel overflow locally */
+#home.hero {
+    width: 100%;
+    max-width: none;
+    margin-left: 0;
+    left: auto;
+    transform: none;
+    overflow: hidden;
+}
+#projects .projects-carousel-wrapper,
+#projects .projects-grid {
+    min-width: 0;
+    max-width: 100%;
+}
+#projects .projects-grid {
+    width: 100%;
+    overflow-x: auto;
+}
