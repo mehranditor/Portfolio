@@ -1,0 +1,7 @@
+
+# MEHRANDITTOR - Search Engine Discovery
+
+User-agent: *
+Allow: /
+
+Sitemap: https://mehrandittor.com.tr/sitemap.xml
