@@ -2158,3 +2158,127 @@ h2 {
     margin-top: 80px;
     border-top: 1px solid var(--border-color);
 }
+
+/* MEHRANDITTOR V2.1 BETA R2.1 — minimalist hero */
+#home .hero-content {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 0 !important;
+    width: 100% !important;
+    max-width: 1200px !important;
+    padding: 40px 24px !important;
+    box-sizing: border-box !important;
+    text-align: center !important;
+}
+#home .hero-content h1 {
+    font-size: clamp(2.2rem, 5.4vw, 5rem) !important;
+    font-weight: 400 !important;
+    line-height: 1.15 !important;
+    letter-spacing: 3px !important;
+    margin: 0 0 24px !important;
+    color: #ffffff !important;
+}
+#home .md-hero-identity {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+#home .md-professional-title {
+    font-family: 'Inter', sans-serif !important;
+    font-size: 14px !important;
+    font-weight: 500 !important;
+    letter-spacing: 4.5px !important;
+    color: #b9b9b9 !important;
+    line-height: 1.6 !important;
+    text-transform: uppercase;
+    text-shadow: none !important;
+}
+#home .md-specialization {
+    font-family: 'Inter', sans-serif;
+    color: #b9b9b9;
+    font-size: clamp(0.75rem, 1.2vw, 1rem);
+    font-weight: 400;
+    letter-spacing: 1.8px;
+    line-height: 1.8;
+    text-transform: uppercase;
+    margin-top: 8px;
+}
+#home .md-hero-divider {
+    width: 55px;
+    height: 1px;
+    background: #555555;
+    margin: 25px auto;
+}
+#home .md-employment {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    font-family: 'Inter', sans-serif;
+    color: #aaaaaa;
+    font-size: clamp(0.85rem, 1.3vw, 1rem);
+    font-weight: 400;
+    line-height: 1.7;
+    letter-spacing: 0.5px;
+}
+#home .md-employment strong {
+    color: #e4e4e4;
+    font-weight: 500;
+}
+#home .hero-buttons {
+    display: flex !important;
+    justify-content: center !important;
+    flex-wrap: wrap !important;
+    gap: 20px !important;
+    margin: 38px 0 0 !important;
+}
+#home .hero-buttons .cta-button {
+    min-width: 190px;
+    box-sizing: border-box;
+    transition: color 0.3s ease, border-color 0.3s ease,
+        background 0.3s ease, box-shadow 0.3s ease !important;
+}
+#home .hero-buttons .cta-button:hover {
+    color: #00d4ff !important;
+    border-color: #00d4ff !important;
+    background: rgba(0, 212, 255, 0.04) !important;
+    box-shadow: 0 0 18px rgba(0, 212, 255, 0.08);
+}
+#navbar .nav-container {
+    width: 100% !important;
+    max-width: 1600px !important;
+    box-sizing: border-box !important;
+    margin: 0 auto !important;
+    padding-left: clamp(20px, 4vw, 60px) !important;
+    padding-right: clamp(20px, 4vw, 60px) !important;
+}
+#navbar .logo {
+    font-size: clamp(0.9rem, 1.4vw, 1.25rem);
+    letter-spacing: 2px;
+}
+@media (min-width: 901px) {
+    #navbar .nav-links { gap: clamp(15px, 2.5vw, 35px) !important; }
+}
+@media (max-width: 600px) {
+    #home .hero-content { padding: 30px 20px !important; }
+    #home .hero-content h1 {
+        font-size: clamp(2rem, 8vw, 3rem) !important;
+        letter-spacing: 1.5px !important;
+        margin-bottom: 20px !important;
+    }
+    #home .md-professional-title {
+        font-size: 14px !important;
+        letter-spacing: 4.5px !important;
+    }
+    #home .md-specialization { max-width: 340px; letter-spacing: 1px; }
+    #home .md-hero-divider { margin: 20px auto; }
+    #home .hero-buttons { gap: 12px !important; margin-top: 28px !important; }
+    #home .hero-buttons .cta-button {
+        min-width: 145px;
+        font-size: 0.75rem;
+        padding: 15px 20px !important;
+    }
+}
+/* END — MEHRANDITTOR V2.1 BETA R2.1 */
