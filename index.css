@@ -2535,3 +2535,194 @@ h2 {
 }
 
 /* END — MEHRANDITTOR V2.4 ALPHA R3 */
+
+
+/* ==========================================
+   MEHRANDITTOR V2.4 ALPHA R4.6
+   OBSIDIAN — SWISS ABOUT DESIGN
+   ========================================== */
+
+#about {
+    width: 100% !important;
+    max-width: 1160px !important;
+    margin: 0 auto !important;
+    padding: 100px 40px !important;
+    scroll-margin-top: 80px;
+}
+
+/* SECTION HEADING */
+
+#about > h2 {
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(24px, 3vw, 32px) !important;
+    font-weight: 300 !important;
+    letter-spacing: 5px !important;
+    color: #eeeeee !important;
+    margin-bottom: 55px !important;
+}
+
+/* SWISS LAYOUT */
+
+#about .about-content {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr);
+    align-items: start !important;
+    gap: 40px !important;
+    width: 100% !important;
+}
+
+/* CENTERED PORTRAIT */
+
+#about .profile-glow {
+    display: flex !important;
+    grid-column: 1;
+    grid-row: 1;
+    width: 100% !important;
+    max-width: 210px !important;
+    height: auto !important;
+    margin: 0 auto !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+#about .profile-glow::before {
+    display: none !important;
+}
+
+#about .about-profile {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 1 / 1;
+    object-fit: cover !important;
+    object-position: center;
+    border-radius: 50% !important;
+    border: 1px solid #404040 !important;
+    background: #090909 !important;
+    box-shadow: 0 12px 35px rgba(0,0,0,0.35) !important;
+    filter: none !important;
+    transform: none !important;
+
+    transition:
+        border-color 0.4s ease,
+        box-shadow 0.4s ease !important;
+}
+
+#about .profile-glow:hover .about-profile {
+    border-color: #777777 !important;
+    transform: none !important;
+    box-shadow: 0 12px 35px rgba(0,0,0,0.45) !important;
+}
+
+/* SYMMETRICAL BIOGRAPHY GRID */
+
+#about .about-text {
+    grid-column: 1;
+    grid-row: 2;
+
+    display: grid !important;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 35px 50px;
+
+    width: 100% !important;
+    max-width: none !important;
+    min-width: 0 !important;
+    text-align: left !important;
+
+    font-family: 'Inter', sans-serif;
+    font-size: 15px !important;
+    font-weight: 400 !important;
+    line-height: 1.85 !important;
+    color: #b9b9b9 !important;
+}
+
+/* CONTENT SECTIONS */
+
+#about .about-intro,
+#about .about-skills,
+#about .about-philosophy,
+#about .about-passions {
+    min-width: 0;
+    margin: 0 !important;
+    padding: 24px 0 !important;
+    border-top: 1px solid #303030;
+    border-radius: 0 !important;
+    background: transparent !important;
+}
+
+/* PROFESSIONAL TITLE */
+
+#about .about-intro h3 {
+    font-size: 24px !important;
+    font-weight: 400 !important;
+    letter-spacing: 0.5px;
+    color: #eeeeee !important;
+    margin: 0 0 16px !important;
+}
+
+/* SUBSECTION TYPOGRAPHY */
+
+#about .about-text h4 {
+    color: #dddddd !important;
+    font-size: 13px !important;
+    font-weight: 500 !important;
+    letter-spacing: 2px !important;
+    margin: 0 0 12px !important;
+}
+
+/* BIOGRAPHY TEXT */
+
+#about .about-text p {
+    margin: 0 !important;
+    font-size: inherit !important;
+    line-height: inherit !important;
+}
+
+#about .about-text strong {
+    color: #dddddd !important;
+    font-weight: 600 !important;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 900px) {
+
+    #about {
+        padding: 80px 24px !important;
+    }
+
+    #about > h2 {
+        margin-bottom: 30px !important;
+    }
+
+    #about .about-content {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 30px !important;
+    }
+
+    #about .profile-glow {
+        max-width: 230px !important;
+    }
+
+    #about .about-text {
+        display: grid !important;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 12px;
+        font-size: 14px !important;
+    }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #about .about-profile {
+        transition: none !important;
+    }
+}
+
+/* END — OBSIDIAN SWISS R4.6 */
