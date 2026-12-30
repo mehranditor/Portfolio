@@ -2459,3 +2459,94 @@ h2 {
 }
 
 /* END - MEHRANDITTOR V2.4 ALPHA R1 */
+
+
+
+/* ==========================================
+   MEHRANDITTOR V2.4 ALPHA R3
+   SILVER REFLECTION BUTTONS
+   ========================================== */
+
+#home .hero-buttons .cta-button {
+    position: relative !important;
+    isolation: isolate;
+    overflow: hidden !important;
+
+    background: transparent !important;
+    color: #e8e8e8 !important;
+    border: 1px solid #b0b0b0 !important;
+
+    transition:
+        color 0.35s ease,
+        border-color 0.35s ease,
+        background 0.35s ease,
+        box-shadow 0.35s ease !important;
+}
+
+/* Silver reflection */
+
+#home .hero-buttons .cta-button::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -120%;
+    width: 65%;
+    height: 100%;
+
+    background: linear-gradient(
+        110deg,
+        transparent 0%,
+        rgba(255,255,255,0.03) 25%,
+        rgba(255,255,255,0.12) 50%,
+        rgba(255,255,255,0.03) 75%,
+        transparent 100%
+    );
+
+    transform: skewX(-20deg);
+    pointer-events: none;
+    z-index: -1;
+    transition: none;
+}
+
+/* Single-pass light sweep */
+
+#home .hero-buttons .cta-button:hover::before,
+#home .hero-buttons .cta-button:focus-visible::before {
+    left: 150%;
+    transition: left 0.7s ease;
+}
+
+/* Metallic hover */
+
+#home .hero-buttons .cta-button:hover,
+#home .hero-buttons .cta-button:focus-visible {
+    color: #ffffff !important;
+    border-color: #ffffff !important;
+
+    background: rgba(255,255,255,0.045) !important;
+
+    box-shadow:
+        0 0 20px rgba(255,255,255,0.08),
+        inset 0 0 12px rgba(255,255,255,0.02)
+        !important;
+}
+
+/* Click feedback */
+
+#home .hero-buttons .cta-button:active {
+    background: rgba(255,255,255,0.12) !important;
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+    #home .hero-buttons .cta-button {
+        transition: none !important;
+    }
+
+    #home .hero-buttons .cta-button::before {
+        display: none !important;
+    }
+}
+
+/* END — MEHRANDITTOR V2.4 ALPHA R3 */
