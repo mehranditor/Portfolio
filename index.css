@@ -3883,3 +3883,74 @@ body.experience-page .experience-card:hover .md-company-logo {
 
 /* END — MEHRANDITTOR V2.4 ALPHA R9.5 */
 
+
+/* ==========================================================
+   MEHRANDITTOR V2.4 ALPHA R9.6
+   SEAMLESS OBSIDIAN TRANSITION
+   ========================================================== */
+
+/* UNIFIED BACKGROUND */
+
+body.experience-page,
+body.experience-page main,
+body.experience-page .experience-hero {
+    background: #0a0a0a !important;
+}
+
+body.experience-page #experience {
+    background: transparent !important;
+    border-top: none !important;
+    box-shadow: none !important;
+}
+
+body.experience-page .experience-hero {
+    border-bottom: none !important;
+    box-shadow: none !important;
+}
+
+body.experience-page .experience-hero::before,
+body.experience-page .experience-hero::after {
+    background: none !important;
+    box-shadow: none !important;
+}
+
+/* HERO ALWAYS VISIBLE */
+
+body.experience-page .experience-hero .hero-content {
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
+    animation: none !important;
+}
+
+/* RESTORE SCROLL REVEAL */
+
+body.experience-page main .fade-in:not(.experience-hero) {
+    opacity: 0 !important;
+    visibility: visible !important;
+    transform: translateY(24px) !important;
+
+    transition:
+        opacity 0.8s ease,
+        transform 0.8s ease !important;
+}
+
+body.experience-page main .fade-in.visible:not(.experience-hero) {
+    opacity: 1 !important;
+    transform: translateY(0) !important;
+}
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    body.experience-page main .fade-in:not(.experience-hero) {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+    }
+
+}
+
+/* END — MEHRANDITTOR V2.4 ALPHA R9.6 */
+
