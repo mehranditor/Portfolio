@@ -3831,3 +3831,55 @@ body.experience-page #experience
 
 /* END — MEHRANDITTOR V2.4 ALPHA R9.4 */
 
+/* ==========================================================
+   MEHRANDITTOR V2.4 ALPHA R9.5
+   EXPERIENCE — VISUAL CORRECTIONS
+   ========================================================== */
+
+/* FULL-SCREEN HERO */
+
+body.experience-page .experience-hero {
+    min-height: 100vh !important;
+    min-height: 100svh !important;
+    height: auto !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    padding: 100px 24px 40px !important;
+    box-sizing: border-box !important;
+}
+
+.experience-page .experience-hero .hero-content {
+    width: 100% !important;
+    margin: 0 auto !important;
+    text-align: center !important;
+    opacity: 1 !important;
+    transform: none !important;
+    animation: none !important;
+}
+
+/* DISABLE SCROLL-DEPENDENT REVEAL ANIMATIONS */
+
+body.experience-page main .fade-in,
+body.experience-page main .fade-in.visible {
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
+    transition: none !important;
+    animation: none !important;
+}
+
+/* ORIGINAL COMPANY LOGO COLORS */
+
+body.experience-page .md-company-logo,
+body.experience-page .experience-card:hover .md-company-logo {
+    filter: none !important;
+    opacity: 1 !important;
+    transition: none !important;
+    animation: none !important;
+}
+
+/* END — MEHRANDITTOR V2.4 ALPHA R9.5 */
+
