@@ -3245,3 +3245,221 @@ h2 {
 
 /* END — OBSIDIAN GALLERY R6.2 */
 
+
+/* ==========================================
+   MEHRANDITTOR V2.4 ALPHA R7
+   OBSIDIAN — CONTACT & FOOTER
+   ========================================== */
+
+/* CONTACT SECTION */
+
+#contact {
+    width: 100% !important;
+    max-width: 1160px !important;
+
+    margin: 0 auto !important;
+    padding: 100px 40px !important;
+
+    text-align: center !important;
+
+    opacity: 1 !important;
+    transform: none !important;
+
+    scroll-margin-top: 80px;
+}
+
+/* SECTION TITLE */
+
+#contact > h2 {
+    font-family: 'Inter', sans-serif;
+
+    font-size: clamp(24px, 3vw, 32px) !important;
+    font-weight: 300 !important;
+
+    letter-spacing: 5px !important;
+
+    color: #eeeeee !important;
+
+    margin-bottom: 45px !important;
+}
+
+/* CONTACT CONTENT */
+
+#contact .contact-content {
+    width: 100% !important;
+    max-width: 900px !important;
+
+    margin: 0 auto !important;
+    padding: 0 !important;
+}
+
+/* SOCIAL LINK CONTAINER */
+
+#contact .social-links {
+    display: flex !important;
+    flex-wrap: wrap !important;
+
+    justify-content: center !important;
+    align-items: center !important;
+
+    gap: 20px 32px !important;
+
+    margin: 0 !important;
+}
+
+/* MINIMALIST SOCIAL LINKS */
+
+#contact .social-links a {
+    display: inline-flex !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    gap: 10px !important;
+
+    width: auto !important;
+    height: auto !important;
+    min-height: 44px;
+
+    padding: 12px 3px !important;
+
+    background: transparent !important;
+
+    border: none !important;
+    border-bottom: 1px solid #383838 !important;
+    border-radius: 0 !important;
+
+    color: #b9b9b9 !important;
+
+    box-shadow: none !important;
+    transform: none !important;
+
+    text-decoration: none !important;
+
+    transition:
+        color 0.3s ease,
+        border-color 0.3s ease !important;
+}
+
+/* SOCIAL LINK TEXT */
+
+#contact .social-links a::after {
+    content: attr(aria-label);
+
+    font-family: 'Inter', sans-serif;
+
+    font-size: 13px !important;
+    font-weight: 400 !important;
+
+    letter-spacing: 0.5px;
+
+    color: inherit;
+}
+
+/* SOCIAL ICONS */
+
+#contact .social-links a i {
+    font-size: 19px !important;
+    color: inherit !important;
+}
+
+/* SILVER HOVER */
+
+#contact .social-links a:hover {
+    color: #ffffff !important;
+
+    background: transparent !important;
+
+    border-bottom-color: #ffffff !important;
+
+    box-shadow: none !important;
+    transform: none !important;
+}
+
+/* KEYBOARD ACCESSIBILITY */
+
+#contact .social-links a:focus-visible {
+    outline: 2px solid #b9b9b9 !important;
+    outline-offset: 5px !important;
+}
+
+/* SWISS FOOTER */
+
+.site-footer {
+    width: 100% !important;
+
+    margin-top: 0 !important;
+    padding: 32px 20px !important;
+
+    border-top: 1px solid #282828 !important;
+
+    background: transparent !important;
+
+    text-align: center !important;
+
+    font-family: 'Inter', sans-serif;
+
+    font-size: 12px !important;
+    font-weight: 400 !important;
+
+    letter-spacing: 0.5px !important;
+
+    color: #888888 !important;
+}
+
+/* OBSIDIAN MUSIC CONTROL */
+
+#music-toggle {
+    background: #151515 !important;
+
+    border: 1px solid #383838 !important;
+
+    box-shadow: none !important;
+}
+
+#music-icon {
+    filter: grayscale(100%);
+}
+
+#music-toggle:hover {
+    border-color: #888888 !important;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    #contact {
+        padding: 75px 24px !important;
+    }
+
+    #contact > h2 {
+        margin-bottom: 30px !important;
+    }
+
+    #contact .social-links {
+        gap: 14px 24px !important;
+    }
+
+    #contact .social-links a::after {
+        font-size: 12px !important;
+    }
+
+    .site-footer {
+        font-size: 11px !important;
+    }
+
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #contact .social-links a {
+        transition: none !important;
+    }
+
+}
+
+/* END — OBSIDIAN CONTACT & FOOTER R7 */
+
