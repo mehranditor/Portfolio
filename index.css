@@ -3954,3 +3954,495 @@ body.experience-page main .fade-in.visible:not(.experience-hero) {
 
 /* END — MEHRANDITTOR V2.4 ALPHA R9.6 */
 
+/* ==========================================================
+   MEHRANDITTOR V2.4 ALPHA R10.3
+   OBSIDIAN — INTERACTIVE CREDENTIALS INDEX
+   ========================================================== */
+
+/* PAGE FOUNDATION */
+
+body.certificates-page {
+    background: #0a0a0a !important;
+    color: #dddddd !important;
+    width: 100% !important;
+    min-width: 0 !important;
+}
+
+.certificates-page main {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    background: #0a0a0a !important;
+}
+
+/* ==========================================================
+   FULL-SCREEN CINEMATIC HERO
+   ========================================================== */
+
+.certificates-page .md-credentials-hero {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    min-height: 100vh !important;
+    min-height: 100svh !important;
+    height: auto !important;
+
+    width: 100% !important;
+    max-width: none !important;
+
+    padding: 100px 24px 40px !important;
+    margin: 0 !important;
+
+    box-sizing: border-box !important;
+
+    background: #0a0a0a !important;
+    border: none !important;
+    box-shadow: none !important;
+
+    text-align: center !important;
+}
+
+.certificates-page .md-credentials-hero-content {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.certificates-page .md-credentials-hero h1 {
+    font-family: 'Inter', sans-serif !important;
+
+    font-size: clamp(28px, 4vw, 58px) !important;
+    font-weight: 400 !important;
+    letter-spacing: 5px !important;
+
+    text-transform: uppercase !important;
+    color: #eeeeee !important;
+
+    margin: 0 0 24px !important;
+}
+
+.certificates-page .md-credentials-hero p {
+    color: #999999 !important;
+    font-size: 13px !important;
+    font-weight: 400 !important;
+    letter-spacing: 2px !important;
+
+    text-transform: uppercase;
+    line-height: 1.8;
+
+    margin: 0 !important;
+}
+
+/* ==========================================================
+   CREDENTIALS ARCHIVE
+   ========================================================== */
+
+.certificates-page .md-credentials-section {
+    width: 100% !important;
+    max-width: 1180px !important;
+    min-width: 0 !important;
+
+    padding: 50px 30px 100px !important;
+    margin: 0 auto !important;
+
+    box-sizing: border-box !important;
+
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+.certificates-page
+.md-credentials-section.md-credentials-ready {
+    display: grid !important;
+
+    grid-template-columns:
+        minmax(0, 340px)
+        minmax(0, 1fr) !important;
+
+    align-items: start !important;
+
+    gap: 45px !important;
+}
+
+/* ==========================================================
+   INTERACTIVE CERTIFICATES INDEX
+   ========================================================== */
+
+.certificates-page .md-credential-index {
+    display: flex;
+    flex-direction: column;
+
+    min-width: 0;
+
+    border-top: 1px solid #303030;
+}
+
+.certificates-page .md-credential-index[hidden] {
+    display: none !important;
+}
+
+.certificates-page .md-index-item {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    width: 100%;
+
+    gap: 7px;
+    padding: 18px 16px;
+
+    box-sizing: border-box;
+
+    font-family: inherit;
+
+    background: transparent;
+    color: #aaaaaa;
+
+    border: none;
+    border-bottom: 1px solid #292929;
+    border-radius: 0;
+
+    text-align: left;
+
+    cursor: pointer;
+
+    transition: background 0.25s ease;
+}
+
+.certificates-page .md-index-item:hover {
+    background: #151515;
+}
+
+.certificates-page .md-index-item[aria-pressed="true"] {
+    background: #1c1c1c;
+    box-shadow: inset 2px 0 #cccccc;
+}
+
+.certificates-page .md-index-item:focus-visible {
+    outline: 2px solid #aaaaaa;
+    outline-offset: -2px;
+}
+
+.certificates-page .md-index-issuer {
+    color: #999999;
+
+    font-size: 10px;
+    font-weight: 400;
+    letter-spacing: 1.5px;
+
+    text-transform: uppercase;
+}
+
+.certificates-page .md-index-title {
+    color: #dddddd;
+
+    font-size: 13px;
+    font-weight: 400;
+
+    line-height: 1.6;
+}
+
+/* ==========================================================
+   CERTIFICATE DETAIL PANEL
+   ========================================================== */
+
+.certificates-page .md-credential-detail {
+    display: flex !important;
+    flex-direction: column;
+
+    min-width: 0 !important;
+
+    width: 100% !important;
+    max-width: 100% !important;
+
+    padding: 0 !important;
+    margin: 0 !important;
+
+    box-sizing: border-box !important;
+
+    gap: 24px;
+}
+
+.certificates-page
+.md-credentials-ready .md-credential-detail {
+    position: sticky;
+    top: 110px;
+}
+
+/* ==========================================================
+   CERTIFICATE CONTENT
+   ========================================================== */
+
+.certificates-page .certificate-card {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+
+    width: 100% !important;
+    max-width: none !important;
+    min-width: 0 !important;
+
+    padding: 35px !important;
+    margin: 0 !important;
+
+    gap: 25px !important;
+
+    box-sizing: border-box !important;
+
+    background: #101010 !important;
+    border: 1px solid #303030 !important;
+    border-radius: 5px !important;
+
+    box-shadow: none !important;
+    transform: none !important;
+}
+
+.certificates-page .certificate-card:hover {
+    background: #101010 !important;
+    box-shadow: none !important;
+    transform: none !important;
+}
+
+.certificates-page
+.md-credentials-ready .certificate-card[hidden] {
+    display: none !important;
+}
+
+.certificates-page .certificate-card.md-lab-selected {
+    animation: mdCredentialReveal 0.4s ease both;
+}
+
+@keyframes mdCredentialReveal {
+
+    from {
+        opacity: 0;
+        transform: translateY(7px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+/* ==========================================================
+   ORIGINAL INSTITUTION LOGOS
+   ========================================================== */
+
+.certificates-page .certificate-logo {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    width: 72px !important;
+    height: 72px !important;
+
+    background: transparent !important;
+    border: none !important;
+
+    flex-shrink: 0;
+}
+
+.certificates-page .certificate-logo img {
+    width: 100% !important;
+    height: 100% !important;
+
+    object-fit: contain !important;
+    border-radius: 5px !important;
+
+    opacity: 1 !important;
+    filter: none !important;
+    transition: none !important;
+}
+
+/* ==========================================================
+   CERTIFICATE TYPOGRAPHY
+   ========================================================== */
+
+.certificates-page .certificate-info {
+    display: flex !important;
+    flex-direction: column !important;
+
+    width: 100% !important;
+    min-width: 0 !important;
+
+    overflow-wrap: anywhere;
+
+    text-align: left !important;
+}
+
+.certificates-page
+.certificate-info > .certificate-title {
+    font-family: 'Inter', sans-serif !important;
+
+    color: #eeeeee !important;
+
+    font-size: clamp(20px, 2.2vw, 28px) !important;
+    font-weight: 400 !important;
+    letter-spacing: 0.3px !important;
+
+    line-height: 1.5 !important;
+    text-transform: none !important;
+
+    margin: 0 0 18px !important;
+}
+
+.certificates-page .certificate-org {
+    order: -1;
+
+    color: #aaaaaa !important;
+
+    font-size: 11px !important;
+    font-weight: 400 !important;
+    letter-spacing: 2px !important;
+
+    text-transform: uppercase;
+
+    margin: 0 0 14px !important;
+}
+
+.certificates-page .certificate-date {
+    color: #999999 !important;
+
+    font-size: 13px !important;
+    font-weight: 400 !important;
+
+    line-height: 1.8 !important;
+
+    margin-bottom: 12px !important;
+}
+
+/* ==========================================================
+   MONOCHROME VERIFICATION LINKS
+   ========================================================== */
+
+.certificates-page .certificate-link {
+    display: inline-flex !important;
+
+    align-items: center !important;
+    align-self: flex-start !important;
+
+    gap: 12px !important;
+
+    color: #cccccc !important;
+
+    font-size: 13px !important;
+    font-weight: 400 !important;
+
+    background: transparent !important;
+    background-image: none !important;
+
+    padding: 10px 0 !important;
+    margin-top: 16px !important;
+
+    border: none !important;
+    border-bottom: 1px solid #444444 !important;
+    border-radius: 0 !important;
+
+    box-shadow: none !important;
+
+    text-decoration: none !important;
+
+    transition:
+        color 0.25s ease,
+        border-color 0.25s ease !important;
+}
+
+.certificates-page .certificate-link::after {
+    content: "↗";
+    font-size: 17px;
+    font-weight: 300;
+}
+
+.certificates-page .certificate-link:hover,
+.certificates-page .certificate-link:focus-visible {
+    color: #ffffff !important;
+    border-color: #ffffff !important;
+}
+
+/* ==========================================================
+   SCROLL REVEAL — PROGRESSIVE ENHANCEMENT
+   ========================================================== */
+
+.certificates-page .md-credentials-reveal {
+    opacity: 0;
+    transform: translateY(20px);
+
+    transition:
+        opacity 0.8s ease,
+        transform 0.8s ease;
+}
+
+.certificates-page .md-credentials-reveal.md-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ==========================================================
+   MOBILE RESPONSIVENESS
+   ========================================================== */
+
+@media (max-width: 760px) {
+
+    .certificates-page
+    .md-credentials-section.md-credentials-ready {
+        grid-template-columns:
+            minmax(0, 1fr) !important;
+
+        gap: 30px !important;
+    }
+
+    .certificates-page .md-credentials-section {
+        padding: 30px 24px 70px !important;
+    }
+
+    .certificates-page .md-credential-index {
+        max-height: 340px;
+        overflow-y: auto;
+    }
+
+    .certificates-page
+    .md-credentials-ready .md-credential-detail {
+        position: static;
+    }
+
+    .certificates-page .certificate-card {
+        padding: 25px !important;
+    }
+
+    .certificates-page .certificate-logo {
+        width: 56px !important;
+        height: 56px !important;
+    }
+
+    .certificates-page .md-credentials-hero h1 {
+        letter-spacing: 2px !important;
+    }
+}
+
+/* ==========================================================
+   REDUCED MOTION ACCESSIBILITY
+   ========================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .certificates-page .md-credentials-reveal {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+    }
+
+    .certificates-page .certificate-card,
+    .certificates-page .md-index-item,
+    .certificates-page .certificate-link {
+        animation: none !important;
+        transition: none !important;
+    }
+
+}
+
+/* END — MEHRANDITTOR V2.4 ALPHA R10.3 */
+
