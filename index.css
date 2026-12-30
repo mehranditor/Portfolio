@@ -2346,6 +2346,103 @@ h2 {
         linear-gradient(180deg, #111111, #080808);
 }
 
+/* ==========================================
+   MEHRANDITTOR V2.4 ALPHA R2.1
+   SILVER NAVIGATION REFINEMENT
+   ========================================== */
+
+#navbar {
+    background: rgba(10, 10, 10, 0.88) !important;
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    border-bottom: 1px solid rgba(255,255,255,0.10) !important;
+    box-shadow: none !important;
+    transition: all 0.35s ease !important;
+}
+
+/* Scrolled navigation */
+
+#navbar.scrolled {
+    background: rgba(10,10,10,0.82) !important;
+    border-bottom-color: rgba(255,255,255,0.18) !important;
+    box-shadow: 0 6px 25px rgba(0,0,0,0.20) !important;
+}
+
+/* Compact desktop header */
+
+@media (min-width: 769px) {
+    #navbar {
+        padding-top: 20px !important;
+        padding-bottom: 20px !important;
+    }
+
+    #navbar.scrolled {
+        padding-top: 14px !important;
+        padding-bottom: 14px !important;
+    }
+}
+
+/* Navigation link interactions */
+
+#navbar .nav-links a {
+    transition:
+        color 0.3s ease,
+        text-shadow 0.3s ease !important;
+}
+
+#navbar .nav-links a:hover,
+#navbar .nav-links a:focus-visible {
+    color: #ffffff !important;
+    text-shadow: 0 0 12px rgba(255,255,255,0.22);
+    transform: none !important;
+}
+
+/* Silver light streak */
+
+#navbar .nav-links a::after {
+    height: 1px !important;
+
+    background: linear-gradient(
+        90deg,
+        rgba(255,255,255,0.15),
+        #eeeeee,
+        rgba(255,255,255,0.15)
+    ) !important;
+
+    box-shadow: 0 0 7px rgba(255,255,255,0.22);
+
+    transition:
+        width 0.35s
+        cubic-bezier(0.4,0,0.2,1) !important;
+}
+
+#navbar .nav-links a:focus-visible::after {
+    width: 100%;
+}
+
+/* Hamburger menu */
+
+#navbar .menu-icon:hover {
+    color: #ffffff !important;
+    background: rgba(255,255,255,0.035) !important;
+    text-shadow: 0 0 10px rgba(255,255,255,0.20);
+}
+
+#navbar .menu-icon:focus-visible {
+    outline-color: #c0c0c0 !important;
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+    #navbar,
+    #navbar * {
+        transition: none !important;
+    }
+}
+
+/* END — MEHRANDITTOR V2.4 ALPHA R2.1 */
+
 /* Cinematic vignette */
 
 #home.hero::after {
