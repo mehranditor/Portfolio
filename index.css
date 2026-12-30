@@ -2909,3 +2909,339 @@ h2 {
 }
 
 /* END — OBSIDIAN SWISS R5 */
+
+/* ==========================================
+   MEHRANDITTOR V2.4 ALPHA R6.2
+   OBSIDIAN — SWISS GALLERY EDITION
+   ========================================== */
+
+/* SECTION TITLE */
+
+#projects > h2 {
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(24px, 3vw, 32px) !important;
+    font-weight: 300 !important;
+    letter-spacing: 5px !important;
+    color: #eeeeee !important;
+    margin-bottom: 60px !important;
+}
+
+/* HORIZONTAL GALLERY */
+
+#projects .projects-carousel-wrapper {
+    position: relative !important;
+}
+
+#projects .projects-grid {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    align-items: stretch !important;
+
+    padding: 65px 0 20px !important;
+
+    overflow-x: auto !important;
+
+    scrollbar-width: none;
+    scroll-behavior: smooth;
+}
+
+/* BORDERLESS PROJECT CARDS */
+
+#projects .project-card {
+    display: flex !important;
+    flex-direction: column !important;
+
+    background: transparent !important;
+
+    border: none !important;
+    border-radius: 0 !important;
+
+    box-shadow: none !important;
+    transform: none !important;
+}
+
+#projects .project-card::before {
+    display: none !important;
+}
+
+#projects .project-card:hover {
+    background: transparent !important;
+    box-shadow: none !important;
+    transform: none !important;
+}
+
+/* CINEMATIC MEDIA FRAME */
+
+#projects .project-carousel {
+    height: 250px !important;
+
+    border: 1px solid #353535 !important;
+    border-radius: 3px !important;
+
+    background: #101010 !important;
+
+    margin-bottom: 24px;
+    flex-shrink: 0;
+
+    transition: border-color 0.35s ease !important;
+}
+
+#projects .project-card:hover .project-carousel {
+    border-color: #666666 !important;
+}
+
+#projects .carousel-slide img {
+    object-fit: contain !important;
+    transform: none !important;
+}
+
+#projects .image-placeholder {
+    background: #101010 !important;
+}
+
+#projects .carousel-slide::after {
+    display: none !important;
+}
+
+/* PROJECT CONTENT */
+
+#projects .project-content {
+    display: flex !important;
+    flex-direction: column !important;
+    flex: 1 !important;
+
+    min-width: 0 !important;
+    padding: 0 2px 15px !important;
+
+    background: transparent !important;
+}
+
+#projects .project-content:only-child {
+    padding-top: 24px !important;
+    border-top: 1px solid #353535;
+}
+
+/* PROJECT TITLES */
+
+#projects .project-content h3 {
+    font-family: 'Inter', sans-serif;
+    font-size: 22px !important;
+    font-weight: 400 !important;
+    letter-spacing: 0.3px !important;
+
+    color: #eeeeee !important;
+    line-height: 1.4 !important;
+
+    margin: 0 0 15px !important;
+}
+
+/* DESCRIPTIONS */
+
+#projects .project-content p {
+    font-size: 13px !important;
+    font-weight: 400 !important;
+    line-height: 1.85 !important;
+
+    color: #aaaaaa !important;
+
+    margin-bottom: 22px !important;
+}
+
+/* TECHNOLOGY LABELS */
+
+#projects .project-tech-stack {
+    display: flex !important;
+    flex-wrap: wrap !important;
+
+    gap: 8px 14px !important;
+
+    margin-bottom: 24px !important;
+}
+
+#projects .tech-tag {
+    padding: 0 !important;
+    margin: 0 !important;
+
+    color: #999999 !important;
+
+    font-size: 12px !important;
+    font-weight: 400 !important;
+
+    background: transparent !important;
+
+    border: none !important;
+    border-radius: 0 !important;
+
+    box-shadow: none !important;
+    transform: none !important;
+}
+
+#projects .tech-tag:hover {
+    color: #ffffff !important;
+    background: transparent !important;
+}
+
+/* PROJECT LINKS */
+
+#projects .project-content a:hover {
+    color: #ffffff !important;
+    transform: none !important;
+}
+
+#projects .project-links {
+    margin-top: auto !important;
+    padding-top: 18px !important;
+
+    border-top: 1px solid #303030;
+
+    display: flex !important;
+    flex-wrap: wrap !important;
+
+    gap: 22px !important;
+}
+
+#projects .project-links a {
+    font-size: 12px !important;
+    font-weight: 400 !important;
+
+    letter-spacing: 1px !important;
+    color: #cccccc !important;
+
+    border: none !important;
+    padding-bottom: 3px;
+
+    text-decoration: none !important;
+}
+
+#projects .project-links a:hover {
+    color: #ffffff !important;
+
+    text-decoration: underline !important;
+    text-underline-offset: 5px;
+}
+
+/* OUTER GALLERY NAVIGATION */
+
+#projects .projects-arrow {
+    top: 0 !important;
+
+    width: 42px !important;
+    height: 42px !important;
+
+    border: 1px solid #404040 !important;
+    border-radius: 3px !important;
+
+    background: transparent !important;
+    color: #cccccc !important;
+
+    font-size: 20px !important;
+
+    transform: none !important;
+    box-shadow: none !important;
+}
+
+#projects .projects-arrow.left {
+    left: auto !important;
+    right: 54px !important;
+}
+
+#projects .projects-arrow.right {
+    right: 0 !important;
+    left: auto !important;
+}
+
+#projects .projects-arrow:hover {
+    color: #ffffff !important;
+    background: #222222 !important;
+    border-color: #888888 !important;
+
+    transform: none !important;
+}
+
+/* INNER IMAGE CAROUSEL NAVIGATION */
+
+#projects .carousel-nav {
+    background: rgba(10,10,10,0.85) !important;
+    border: 1px solid #555555 !important;
+    color: #ffffff !important;
+}
+
+#projects .carousel-nav:hover {
+    background: #333333 !important;
+    transform: translateY(-50%) !important;
+}
+
+#projects .carousel-nav[hidden] {
+    display: none !important;
+}
+
+#projects .carousel-indicator {
+    background: #777777 !important;
+}
+
+#projects .carousel-indicator.active {
+    background: #eeeeee !important;
+}
+
+/* KEYBOARD ACCESSIBILITY */
+
+#projects .projects-arrow:focus-visible,
+#projects .carousel-nav:focus-visible,
+#projects .project-links a:focus-visible {
+    outline: 2px solid #b9b9b9 !important;
+    outline-offset: 4px;
+}
+
+#projects .project-card:focus-within .carousel-nav {
+    opacity: 1;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    #projects .projects-grid {
+        padding-top: 20px !important;
+    }
+
+    #projects .project-carousel {
+        height: 200px !important;
+    }
+
+    #projects .project-content h3 {
+        font-size: 19px !important;
+    }
+
+    #projects .project-content p {
+        font-size: 13px !important;
+    }
+
+    #projects .projects-arrow {
+        display: none !important;
+    }
+
+    #projects .carousel-nav:not([hidden]) {
+        opacity: 1 !important;
+    }
+
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #projects .projects-grid {
+        scroll-behavior: auto !important;
+    }
+
+    #projects .project-carousel,
+    #projects .project-card,
+    #projects .carousel-container {
+        transition: none !important;
+    }
+
+}
+
+/* END — OBSIDIAN GALLERY R6.2 */
+
