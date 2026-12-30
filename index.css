@@ -3463,3 +3463,371 @@ h2 {
 
 /* END — OBSIDIAN CONTACT & FOOTER R7 */
 
+
+/* ==========================================================
+   MEHRANDITTOR V2.4 ALPHA R9.4
+   OBSIDIAN SWISS — PROFESSIONAL EXPERIENCE
+   ========================================================== */
+
+body.experience-page {
+    background: #0a0a0a !important;
+    color: #e4e4e4;
+    width: 100% !important;
+    min-width: 0 !important;
+}
+
+.experience-page main {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+}
+
+/* ==========================================================
+   EXPERIENCE HERO
+   ========================================================== */
+
+.experience-page .experience-hero {
+    position: relative !important;
+    overflow: hidden !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-height: 340px !important;
+    height: auto !important;
+    padding: 140px 24px 85px !important;
+    box-sizing: border-box !important;
+    background: #101010 !important;
+}
+
+.experience-page .experience-hero .hero-bg {
+    display: none !important;
+}
+
+.experience-page .experience-hero h1 {
+    font-size: clamp(30px, 4vw, 58px) !important;
+    font-weight: 400 !important;
+    letter-spacing: 5px !important;
+}
+
+/* ==========================================================
+   EXPERIENCE SECTION
+   ========================================================== */
+
+.experience-page #experience {
+    width: 100% !important;
+    max-width: 1180px !important;
+    min-width: 0 !important;
+    padding: 80px 30px !important;
+    margin: 0 auto !important;
+    box-sizing: border-box !important;
+}
+
+.experience-page #experience > h2 {
+    color: #dddddd !important;
+    font-size: 24px !important;
+    font-weight: 400 !important;
+    letter-spacing: 4px !important;
+    text-align: left !important;
+    margin: 0 0 50px !important;
+}
+
+.experience-page .experience-container {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    gap: 0 !important;
+    box-sizing: border-box !important;
+}
+
+/* ==========================================================
+   SWISS EDITORIAL EXPERIENCE ROWS
+   ========================================================== */
+
+.experience-page .experience-card {
+    display: grid !important;
+    grid-template-columns: 190px minmax(0, 1fr) !important;
+    align-items: start !important;
+    gap: 45px !important;
+
+    width: 100% !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+
+    padding: 42px 0 !important;
+    margin: 0 !important;
+
+    background: transparent !important;
+    border: none !important;
+    border-top: 1px solid #292929 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    transform: none !important;
+}
+
+.experience-page .experience-card:hover {
+    background: transparent !important;
+    transform: none !important;
+    box-shadow: none !important;
+}
+
+/* ==========================================================
+   COMPANY LOGOS AND EMPLOYMENT DATES
+   ========================================================== */
+
+.experience-page .experience-date {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 20px !important;
+    width: auto !important;
+
+    color: #909090 !important;
+    font-size: 12px !important;
+    font-weight: 400 !important;
+    letter-spacing: 1px !important;
+}
+
+.experience-page .md-company-logo-wrapper {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 76px !important;
+    height: 76px !important;
+    overflow: hidden !important;
+    border-radius: 6px !important;
+    background: transparent !important;
+}
+
+.experience-page .md-company-logo {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain !important;
+    filter: grayscale(100%) !important;
+    opacity: 0.9;
+    transition: filter 0.3s ease, opacity 0.3s ease !important;
+}
+
+.experience-page .experience-card:hover .md-company-logo {
+    filter: grayscale(0%) !important;
+    opacity: 1;
+}
+
+/* ==========================================================
+   PROFESSIONAL TYPOGRAPHY
+   ========================================================== */
+
+.experience-page .experience-content {
+    width: 100% !important;
+    min-width: 0 !important;
+    overflow-wrap: break-word;
+}
+
+.experience-page .experience-header {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 8px !important;
+    margin-bottom: 22px !important;
+}
+
+.experience-page .experience-content h3 {
+    color: #eeeeee !important;
+    font-size: 25px !important;
+    font-weight: 400 !important;
+    line-height: 1.4 !important;
+    margin: 0 0 8px !important;
+}
+
+.experience-page .experience-header h4 {
+    color: #bcbcbc !important;
+    font-size: 16px !important;
+    font-weight: 500 !important;
+    margin: 0 !important;
+}
+
+.experience-page .experience-type {
+    color: #888888 !important;
+    font-size: 12px !important;
+    font-weight: 400 !important;
+    background: transparent !important;
+    border: none !important;
+    padding: 0 !important;
+}
+
+.experience-page .experience-content p {
+    color: #bbbbbb !important;
+    font-size: 14px !important;
+    line-height: 1.9 !important;
+    margin: 0 0 18px !important;
+}
+
+.experience-page .experience-content ul {
+    padding-left: 18px !important;
+    margin: 0 0 24px !important;
+}
+
+.experience-page .experience-content li {
+    color: #a6a6a6 !important;
+    font-size: 14px !important;
+    line-height: 1.8 !important;
+    margin-bottom: 8px !important;
+}
+
+/* ==========================================================
+   MONOCHROME TECHNOLOGY TAGS
+   ========================================================== */
+
+.experience-page .experience-tech {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    gap: 8px !important;
+}
+
+body.experience-page #experience
+.experience-tech .tech-tag {
+    color: #aaaaaa !important;
+    background: transparent !important;
+    border: 1px solid #333333 !important;
+    border-radius: 3px !important;
+    padding: 6px 10px !important;
+    font-size: 11px !important;
+    font-weight: 400 !important;
+    box-shadow: none !important;
+    transition: none !important;
+}
+
+body.experience-page #experience
+.experience-tech .tech-tag:hover {
+    color: #eeeeee !important;
+    background: #161616 !important;
+    border-color: #666666 !important;
+}
+
+/* ==========================================================
+   SYNERGY MAZE AI — GROUPED POSITIONS
+   ========================================================== */
+
+.experience-page .md-company-heading {
+    margin-bottom: 28px !important;
+}
+
+.experience-page .md-company-position {
+    padding-left: 22px !important;
+    margin-bottom: 30px !important;
+    border-left: 1px solid #383838 !important;
+}
+
+.experience-page .md-company-position:last-child {
+    margin-bottom: 0 !important;
+}
+
+.experience-page .md-company-position h4 {
+    font-size: 19px !important;
+    font-weight: 400 !important;
+    color: #dddddd !important;
+    margin: 0 0 8px !important;
+}
+
+.experience-page .md-position-period {
+    font-size: 12px !important;
+    color: #888888 !important;
+    margin-bottom: 18px !important;
+}
+
+/* ==========================================================
+   SWISS EXPERIENCE HIGHLIGHTS
+   ========================================================== */
+
+.experience-page .skills {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 40px 60px !important;
+    max-width: 1120px !important;
+    margin: 50px auto !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+}
+
+.experience-page .skill-group {
+    background: transparent !important;
+    border: none !important;
+    border-top: 1px solid #303030 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    padding: 24px 0 !important;
+    margin: 0 !important;
+    min-width: 0 !important;
+    text-align: left !important;
+    transform: none !important;
+}
+
+.experience-page .skill-group h3 {
+    font-size: 17px !important;
+    font-weight: 400 !important;
+    color: #dddddd !important;
+    letter-spacing: 0.5px !important;
+    text-align: left !important;
+    margin-bottom: 20px !important;
+}
+
+.experience-page .skill-list {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: flex-start !important;
+    gap: 12px 18px !important;
+}
+
+.experience-page .skill {
+    background: transparent !important;
+    border: none !important;
+    color: #999999 !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    font-size: 13px !important;
+    font-weight: 400 !important;
+    transform: none !important;
+}
+
+.experience-page .skill:hover {
+    color: #eeeeee !important;
+}
+
+/* ==========================================================
+   RESPONSIVE MOBILE LAYOUT
+   ========================================================== */
+
+@media (max-width: 700px) {
+
+    .experience-page #experience {
+        padding: 50px 24px !important;
+    }
+
+    .experience-page .experience-card {
+        grid-template-columns: minmax(0, 1fr) !important;
+        gap: 24px !important;
+        padding: 32px 0 !important;
+    }
+
+    .experience-page .experience-date {
+        flex-direction: row-reverse !important;
+        justify-content: flex-end !important;
+        align-items: center !important;
+    }
+
+    .experience-page .md-company-logo-wrapper {
+        width: 52px !important;
+        height: 52px !important;
+    }
+
+    .experience-page .experience-content h3 {
+        font-size: 22px !important;
+    }
+
+    .experience-page .skills {
+        grid-template-columns: minmax(0, 1fr) !important;
+        gap: 24px !important;
+    }
+}
+
+/* END — MEHRANDITTOR V2.4 ALPHA R9.4 */
+
