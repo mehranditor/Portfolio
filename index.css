@@ -5259,3 +5259,445 @@ body.md-home-seamless #about {
 
 /* END — R3.3 */
 
+
+
+/* ==========================================================
+   MEHRANDITTOR V3.0 ALPHA R3.9
+   OBSIDIAN ATMOSPHERE
+   ========================================================== */
+
+
+/* ==========================================================
+   01 — BACKGROUND ANIMATION FOUNDATION
+   ========================================================== */
+
+#md-overview,
+#md-philosophy,
+#md-storyline-invitation {
+    position: relative !important;
+
+    isolation: isolate;
+
+    background-color: #0a0a0a !important;
+}
+
+
+/* Independent background layers */
+
+#md-overview::before,
+#md-philosophy::before,
+#md-philosophy::after,
+#md-storyline-invitation::before,
+#md-storyline-invitation::after {
+
+    content: "" !important;
+
+    position: absolute !important;
+
+    inset: 0 !important;
+
+    z-index: -1 !important;
+
+    pointer-events: none !important;
+
+    mask-image: linear-gradient(
+        to bottom,
+        transparent 0%,
+        #000 25%,
+        #000 75%,
+        transparent 100%
+    );
+
+}
+
+
+/* ==========================================================
+   02 — AT A GLANCE
+   FLOATING SILVER PARTICLES
+   ========================================================== */
+
+#md-overview::before {
+
+    background-image:
+
+        radial-gradient(
+            circle,
+            rgba(255, 255, 255, 0.42) 1px,
+            transparent 1.8px
+        ),
+
+        radial-gradient(
+            circle,
+            rgba(200, 200, 200, 0.28) 1.3px,
+            transparent 2.2px
+        ),
+
+        radial-gradient(
+            circle,
+            rgba(160, 160, 160, 0.18) 1px,
+            transparent 2px
+        );
+
+    background-size:
+
+        79px 79px,
+
+        113px 113px,
+
+        173px 173px;
+
+    background-position:
+
+        0 0,
+
+        30px 50px,
+
+        70px 20px;
+
+    opacity: 0.8;
+
+    animation:
+
+        md-obsidian-particles
+        20s linear infinite;
+
+}
+
+
+@keyframes md-obsidian-particles {
+
+    0% {
+
+        background-position:
+
+            0 0,
+
+            30px 50px,
+
+            70px 20px;
+
+    }
+
+    100% {
+
+        background-position:
+
+            79px -79px,
+
+            -83px -63px,
+
+            243px -153px;
+
+    }
+
+}
+
+
+/* ==========================================================
+   03 — HOW I ENGINEER
+   MOVING ARCHITECTURAL GRID
+   ========================================================== */
+
+#md-philosophy::before {
+
+    background-image:
+
+        linear-gradient(
+            rgba(220, 220, 220, 0.09) 1px,
+            transparent 1px
+        ),
+
+        linear-gradient(
+            90deg,
+            rgba(220, 220, 220, 0.09) 1px,
+            transparent 1px
+        );
+
+    background-size: 55px 55px;
+
+    opacity: 0.75;
+
+    animation:
+
+        md-obsidian-grid
+        12s linear infinite;
+
+}
+
+
+@keyframes md-obsidian-grid {
+
+    0% {
+        background-position: 0 0;
+    }
+
+    100% {
+        background-position: 55px 55px;
+    }
+
+}
+
+
+/* ==========================================================
+   04 — HOW I ENGINEER
+   TRAVELING ARCHITECTURAL LIGHT
+   ========================================================== */
+
+#md-philosophy::after {
+
+    background-image:
+
+        linear-gradient(
+
+            115deg,
+
+            transparent 25%,
+
+            rgba(210, 210, 210, 0.025) 40%,
+
+            rgba(230, 230, 230, 0.13) 50%,
+
+            rgba(210, 210, 210, 0.025) 60%,
+
+            transparent 75%
+
+        );
+
+    background-size: 250% 100%;
+
+    background-repeat: no-repeat;
+
+    opacity: 0.85;
+
+    animation:
+
+        md-obsidian-light
+        14s ease-in-out infinite;
+
+}
+
+
+@keyframes md-obsidian-light {
+
+    0%,
+    100% {
+
+        background-position: 100% 50%;
+
+    }
+
+    50% {
+
+        background-position: 0% 50%;
+
+    }
+
+}
+
+
+/* ==========================================================
+   05 — BEYOND THE PROFESSION
+   CINEMATIC SILVER AURORA
+   ========================================================== */
+
+#md-storyline-invitation::before {
+
+    background-image:
+
+        radial-gradient(
+
+            ellipse at 20% 50%,
+
+            rgba(190, 190, 190, 0.23),
+
+            transparent 60%
+
+        ),
+
+        radial-gradient(
+
+            ellipse at 80% 45%,
+
+            rgba(120, 120, 120, 0.16),
+
+            transparent 65%
+
+        ),
+
+        radial-gradient(
+
+            ellipse at 50% 65%,
+
+            rgba(210, 210, 210, 0.08),
+
+            transparent 55%
+
+        );
+
+    background-size:
+
+        180% 180%,
+
+        160% 160%,
+
+        140% 140%;
+
+    opacity: 0.85;
+
+    animation:
+
+        md-obsidian-aurora
+        13s ease-in-out infinite;
+
+}
+
+
+@keyframes md-obsidian-aurora {
+
+    0%,
+    100% {
+
+        background-position:
+
+            0% 50%,
+
+            100% 50%,
+
+            50% 0%;
+
+    }
+
+    50% {
+
+        background-position:
+
+            100% 50%,
+
+            0% 50%,
+
+            50% 100%;
+
+    }
+
+}
+
+
+/* ==========================================================
+   06 — BEYOND THE PROFESSION
+   BREATHING AMBIENT ILLUMINATION
+   ========================================================== */
+
+#md-storyline-invitation::after {
+
+    background-image:
+
+        radial-gradient(
+
+            ellipse at center,
+
+            rgba(220, 220, 220, 0.075),
+
+            transparent 65%
+
+        );
+
+    opacity: 0.5;
+
+    animation:
+
+        md-obsidian-breathing
+        8s ease-in-out infinite;
+
+}
+
+
+@keyframes md-obsidian-breathing {
+
+    0%,
+    100% {
+
+        opacity: 0.25;
+
+    }
+
+    50% {
+
+        opacity: 0.9;
+
+    }
+
+}
+
+
+/* ==========================================================
+   07 — MOBILE OPTIMIZATION
+   ========================================================== */
+
+@media (max-width: 760px) {
+
+    #md-overview::before {
+
+        opacity: 0.5;
+
+        animation-duration: 28s;
+
+    }
+
+
+    #md-philosophy::before {
+
+        opacity: 0.45;
+
+        animation-duration: 18s;
+
+    }
+
+
+    #md-philosophy::after {
+
+        opacity: 0.5;
+
+        animation-duration: 20s;
+
+    }
+
+
+    #md-storyline-invitation::before {
+
+        opacity: 0.6;
+
+        animation-duration: 18s;
+
+    }
+
+}
+
+
+/* ==========================================================
+   08 — REDUCED MOTION ACCESSIBILITY
+   ========================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #md-overview::before,
+
+    #md-philosophy::before,
+
+    #md-philosophy::after,
+
+    #md-storyline-invitation::before,
+
+    #md-storyline-invitation::after {
+
+        animation: none !important;
+
+    }
+
+}
+
+
+/* ==========================================================
+   END — MEHRANDITTOR V3.0 ALPHA R3.9
+   OBSIDIAN ATMOSPHERE
+   ========================================================== */
+
