@@ -4852,3 +4852,410 @@ body.md-home-seamless #about {
 
 /* END — MEHRANDITTOR V2.4 ALPHA R11.7 */
 
+/* MEHRANDITTOR V3.0 ALPHA R3.3 */
+
+
+
+        .md-expansion-section {
+            background: #0a0a0a !important;
+            color: #b9b9b9 !important;
+            width: 100%;
+            padding: 100px 24px !important;
+            margin: 0 !important;
+            border: 0 !important;
+            box-shadow: none !important;
+            box-sizing: border-box;
+            font-family: Inter, sans-serif;
+        }
+
+        .md-expansion-section h2 {
+            color: #eeeeee !important;
+            font-size: clamp(1.5rem, 3vw, 2rem) !important;
+            font-weight: 400 !important;
+            letter-spacing: 4px !important;
+            text-transform: uppercase;
+            text-align: center;
+            margin: 0 0 55px !important;
+        }
+
+        .md-expansion-section h2::after,
+        .md-expansion-section h2::before {
+            display: none !important;
+        }
+
+        /* PROFESSIONAL OVERVIEW */
+
+        .md-overview-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            max-width: 1100px;
+            margin: auto;
+            gap: 55px 30px;
+        }
+
+        .md-stat {
+            text-align: center;
+            background: transparent;
+            border: none;
+            padding: 20px 10px;
+        }
+
+        .md-stat strong {
+            display: block;
+            color: #ededed;
+            font-size: clamp(2rem, 4vw, 3.2rem);
+            font-weight: 300;
+            letter-spacing: 2px;
+            line-height: 1.3;
+        }
+
+        .md-stat span {
+            display: block;
+            color: #999999;
+            font-size: 12px;
+            letter-spacing: 1px;
+            margin-top: 12px;
+        }
+
+        /* ENGINEERING PHILOSOPHY */
+
+        .md-expansion-intro {
+            max-width: 650px;
+            margin: -25px auto 55px;
+            text-align: center;
+            color: #aaaaaa;
+            font-size: 15px;
+            line-height: 1.9;
+        }
+
+        .md-philosophy-list {
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .md-principle {
+            display: grid;
+            grid-template-columns: 100px minmax(0, 1fr);
+            gap: 25px;
+            align-items: center;
+            border-bottom: 1px solid #292929;
+            padding: 30px 0;
+            background: transparent;
+        }
+
+        .md-principle:last-child {
+            border-bottom: none;
+        }
+
+        .md-principle-number {
+            color: #888888;
+            font-size: 30px;
+            font-weight: 300;
+            letter-spacing: 2px;
+        }
+
+        .md-principle h3 {
+            font-size: 20px;
+            font-weight: 400;
+            color: #eeeeee;
+            margin: 0 0 10px;
+        }
+
+        .md-principle p {
+            color: #aaaaaa;
+            font-size: 14px;
+            line-height: 1.8;
+            margin: 0;
+        }
+
+        /* STORYLINE INVITATION */
+
+        #md-storyline-invitation {
+            text-align: center;
+            background: radial-gradient(
+                ellipse at center,
+                #141414 0%,
+                #0a0a0a 72%
+            ) !important;
+            padding: 130px 24px !important;
+        }
+
+        #md-storyline-invitation h2 {
+            margin-bottom: 25px !important;
+        }
+
+        .md-storyline-rule {
+            width: 55px;
+            height: 1px;
+            background: #666666;
+            margin: 30px auto;
+        }
+
+        .md-storyline-quote {
+            color: #b9b9b9;
+            max-width: 650px;
+            margin: 0 auto 40px;
+            line-height: 1.9;
+            font-size: 16px;
+        }
+
+        .md-storyline-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 20px;
+            border: 1px solid #555555;
+            padding: 16px 28px;
+            color: #dddddd !important;
+            text-decoration: none !important;
+            font-size: 12px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            transition:
+                background 0.3s,
+                border-color 0.3s,
+                color 0.3s;
+        }
+
+        .md-storyline-button:hover {
+            border-color: #eeeeee;
+            background: #171717;
+            color: #ffffff !important;
+        }
+
+        .md-storyline-button:focus-visible {
+            outline: 2px solid #eeeeee;
+            outline-offset: 5px;
+        }
+
+        /* RESPONSIVE DESIGN */
+
+        @media (max-width: 760px) {
+
+            .md-expansion-section {
+                padding: 70px 24px !important;
+            }
+
+            .md-expansion-section h2 {
+                letter-spacing: 2px !important;
+                margin-bottom: 35px !important;
+            }
+
+            .md-overview-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 30px 15px;
+            }
+
+            .md-principle {
+                grid-template-columns: 45px minmax(0, 1fr);
+                gap: 15px;
+                padding: 25px 0;
+            }
+
+            .md-principle-number {
+                font-size: 22px;
+            }
+
+            #md-storyline-invitation {
+                padding: 90px 24px !important;
+            }
+
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            .md-storyline-button {
+                transition: none !important;
+            }
+
+        }
+
+    
+
+
+
+        /* FULL-SCREEN INDEPENDENT SECTIONS */
+
+        :is(
+            #md-overview,
+            #md-philosophy,
+            #md-storyline-invitation
+        ) {
+
+            display: flex !important;
+            flex-direction: column !important;
+
+            align-items: center !important;
+            justify-content: center !important;
+
+            width: 100% !important;
+            max-width: none !important;
+
+            min-height: 100vh !important;
+            min-height: 100svh !important;
+            height: auto !important;
+
+            margin: 0 auto !important;
+            padding: 80px 24px !important;
+
+            box-sizing: border-box !important;
+
+            background-color: #0a0a0a !important;
+
+        }
+
+        /* SECTION HEADING ALIGNMENT */
+
+        :is(
+            #md-overview,
+            #md-philosophy,
+            #md-storyline-invitation
+        ) h2 {
+
+            width: 100%;
+            text-align: center !important;
+            margin: 0 auto 55px !important;
+
+        }
+
+        /* PROFESSIONAL OVERVIEW */
+
+        #md-overview .md-overview-grid {
+
+            width: 100% !important;
+            max-width: 1100px !important;
+
+            margin: 0 auto !important;
+
+            grid-template-columns:
+                repeat(3, minmax(0, 1fr));
+
+            gap: 45px 35px !important;
+
+        }
+
+        #md-overview .md-stat {
+
+            padding: 15px 10px !important;
+            text-align: center !important;
+
+        }
+
+        /* ENGINEERING PHILOSOPHY */
+
+        #md-philosophy h2 {
+
+            margin-bottom: 22px !important;
+
+        }
+
+        #md-philosophy .md-expansion-intro {
+
+            width: 100% !important;
+            max-width: 650px !important;
+
+            margin: 0 auto 40px !important;
+
+            text-align: center !important;
+
+        }
+
+        #md-philosophy .md-philosophy-list {
+
+            width: 100% !important;
+            max-width: 820px !important;
+
+            margin: 0 auto !important;
+
+        }
+
+        #md-philosophy .md-principle {
+
+            grid-template-columns:
+                80px minmax(0, 1fr) !important;
+
+            gap: 25px !important;
+            padding: 24px 0 !important;
+
+        }
+
+        /* STORYLINE INVITATION */
+
+        #md-storyline-invitation {
+
+            text-align: center !important;
+
+            background: radial-gradient(
+                ellipse at center,
+                #161616 0%,
+                #0a0a0a 70%
+            ) !important;
+
+        }
+
+        #md-storyline-invitation h2 {
+
+            margin-bottom: 8px !important;
+
+        }
+
+        .md-storyline-rule {
+
+            margin: 24px auto !important;
+
+        }
+
+        .md-storyline-quote {
+
+            width: 100%;
+            max-width: 650px;
+
+            text-align: center !important;
+            margin: 0 auto 35px !important;
+
+        }
+
+        .md-storyline-button {
+
+            margin: 0 auto !important;
+
+        }
+
+        /* MOBILE */
+
+        @media (max-width: 760px) {
+
+            :is(
+                #md-overview,
+                #md-philosophy,
+                #md-storyline-invitation
+            ) {
+
+                padding: 70px 24px !important;
+
+            }
+
+            #md-overview .md-overview-grid {
+
+                grid-template-columns:
+                    repeat(2, minmax(0, 1fr));
+
+                gap: 30px 15px !important;
+
+            }
+
+            #md-philosophy .md-principle {
+
+                grid-template-columns:
+                    45px minmax(0, 1fr) !important;
+
+                gap: 15px !important;
+                padding: 20px 0 !important;
+
+            }
+
+        }
+
+    
+
+/* END — R3.3 */
+
