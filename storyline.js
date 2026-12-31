@@ -106,7 +106,7 @@
 
             document.documentElement.style.setProperty(
                 "--sl-nav-height",
-                header.offsetHeight + "px"
+                header.querySelector(".sl-header-inner").offsetHeight + "px"
             );
 
         }
