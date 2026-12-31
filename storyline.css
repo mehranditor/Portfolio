@@ -90,3 +90,86 @@ a:focus-visible { outline: 2px solid #e2e2e2; outline-offset: 5px; }
     html { scroll-behavior: auto; }
     *, *::before, *::after { transition: none !important; animation: none !important; }
 }
+
+/* ==========================================================
+   MEHRANDITTOR V3.0 ALPHA R1.2
+   LAYOUT STABILITY & CINEMATIC SCROLL REVEAL
+   ========================================================== */
+
+/* Independent measured navigation height */
+
+html {
+    scroll-padding-top:
+        calc(var(--sl-header-offset, var(--sl-nav-height)) + 24px);
+}
+
+/* Stable hero dimensions */
+
+.storyline-page .sl-hero {
+    min-height:
+        calc(100vh - var(--sl-header-offset, var(--sl-nav-height)));
+
+    min-height:
+        calc(100svh - var(--sl-header-offset, var(--sl-nav-height)));
+}
+
+/* Stable chapter navigation */
+
+@media (min-width: 901px) {
+
+    .storyline-page .sl-aside {
+
+        top: calc(
+            var(--sl-header-offset, var(--sl-nav-height)) + 42px
+        );
+
+        max-height: calc(
+            100vh - var(--sl-header-offset, var(--sl-nav-height))
+            - 60px
+        );
+
+    }
+
+}
+
+/* Cinematic fade-in animation */
+
+@keyframes sl-cinematic-reveal {
+
+    from {
+        opacity: 0;
+        transform: translateY(24px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+.storyline-page .sl-reveal-active {
+
+    animation:
+        sl-cinematic-reveal
+        1.1s
+        cubic-bezier(0.22, 1, 0.36, 1)
+        both;
+
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .storyline-page .sl-reveal-active {
+
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+
+    }
+
+}
+
+/* END — MEHRANDITTOR V3.0 ALPHA R1.2 */
