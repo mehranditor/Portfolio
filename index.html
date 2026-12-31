@@ -146,8 +146,53 @@
 
 <!-- END — MEHRANDITTOR V2.2 BETA -->
 
+<!-- MEHRANDITTOR V2.4 ALPHA R11.7 — SEAMLESS HERO -->
+<style id="md-home-seamless-production">
+body.md-home-seamless {
+    background: #0a0a0a !important;
+}
+body.md-home-seamless #home {
+    position: relative !important;
+    isolation: isolate;
+    background-color: #0a0a0a !important;
+    border-bottom: none !important;
+    box-shadow: none !important;
+}
+body.md-home-seamless #home .hero-content {
+    position: relative;
+    z-index: 3 !important;
+}
+body.md-home-seamless #md-hero-blend {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 200px;
+    background: linear-gradient(
+        to bottom,
+        rgba(10, 10, 10, 0) 0%,
+        rgba(10, 10, 10, 0.35) 40%,
+        rgba(10, 10, 10, 0.8) 75%,
+        #0a0a0a 100%
+    );
+    pointer-events: none;
+    z-index: 2;
+}
+body.md-home-seamless #about {
+    background: #0a0a0a !important;
+    border-top: none !important;
+    box-shadow: none !important;
+}
+@media (max-width: 760px) {
+    body.md-home-seamless #md-hero-blend {
+        height: 100px;
+    }
+}
+</style>
+<!-- END — R11.7 -->
+
 </head>
-<body>
+<body class="md-home-seamless">
 <!-- =========================
          NAVIGATION
     ========================== -->
@@ -244,6 +289,7 @@
                 </a>
 </div>
 </div>
+<div id="md-hero-blend" aria-hidden="true"></div>
 </section>
 <!-- =========================
          ABOUT
