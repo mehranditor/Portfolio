@@ -112,3 +112,160 @@ a:focus-visible { outline: 2px solid #e2e2e2; outline-offset: 5px; }
     .storyline-page .sl-reveal-active { opacity: 1 !important; transform: none !important; }
 }
 /* END — MEHRANDITTOR V3.0 ALPHA R1.4 */
+
+/* ==========================================================
+   MEHRANDITTOR V3.0 ALPHA
+   STORYLINE — CINEMATIC IDENTITY
+   ========================================================== */
+
+
+/* ==========================================================
+   01 — STATIC CINEMATIC PORTRAIT
+   ========================================================== */
+
+#md-static-portrait {
+
+    display: block !important;
+
+    visibility: visible !important;
+
+    position: fixed !important;
+
+    top: max(100px, 14vh);
+
+    right: 5vw;
+
+    width: 600px;
+
+    max-width: calc(100vw - 40px);
+
+    height: auto;
+
+    opacity: 0.3;
+
+    z-index: 20 !important;
+
+    pointer-events: none !important;
+
+    user-select: none !important;
+
+    transform: none !important;
+
+    animation: none !important;
+
+    transition: none !important;
+
+    mix-blend-mode: screen;
+
+    filter:
+
+        grayscale(100%)
+
+        brightness(0.85)
+
+        contrast(1.08);
+
+}
+
+
+/* ==========================================================
+   02 — CINEMATIC EDGE DISSOLUTION
+   ========================================================== */
+
+#md-static-portrait {
+
+    mask-image:
+
+        radial-gradient(
+
+            ellipse at 55% 40%,
+
+            black 20%,
+
+            rgba(0, 0, 0, 0.9) 35%,
+
+            rgba(0, 0, 0, 0.45) 55%,
+
+            transparent 75%
+
+        );
+
+    -webkit-mask-image:
+
+        radial-gradient(
+
+            ellipse at 55% 40%,
+
+            black 20%,
+
+            rgba(0, 0, 0, 0.9) 35%,
+
+            rgba(0, 0, 0, 0.45) 55%,
+
+            transparent 75%
+
+        );
+
+}
+
+
+/* ==========================================================
+   03 — MOBILE RESPONSIVENESS
+   ========================================================== */
+
+@media (max-width: 760px) {
+
+    #md-static-portrait {
+
+        width: 340px;
+
+        max-width: 80vw;
+
+        top: 15vh;
+
+        right: 0;
+
+        opacity: 0.18;
+
+    }
+
+}
+
+
+/* ==========================================================
+   04 — REDUCED MOTION ACCESSIBILITY
+   ========================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #md-static-portrait {
+
+        animation: none !important;
+
+        transition: none !important;
+
+        transform: none !important;
+
+    }
+
+}
+
+
+/* ==========================================================
+   05 — PRINT OPTIMIZATION
+   ========================================================== */
+
+@media print {
+
+    #md-static-portrait {
+
+        display: none !important;
+
+    }
+
+}
+
+
+/* ==========================================================
+   END — STORYLINE CINEMATIC IDENTITY
+   ========================================================== */
