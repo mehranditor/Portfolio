@@ -5700,4 +5700,225 @@ body.md-home-seamless #about {
    END — MEHRANDITTOR V3.0 ALPHA R3.9
    OBSIDIAN ATMOSPHERE
    ========================================================== */
+/* ==========================================================
+   MEHRANDITTOR V3.0 ALPHA R4.0
+   CINEMATIC SILVER IDENTITY
+   ========================================================== */
 
+
+/* ==========================================================
+   01 — DESIGN CONFIGURATION
+   ========================================================== */
+
+:root {
+
+    --md-silver-divider-opacity: 0.55;
+
+    --md-silver-divider-width: 75%;
+
+    --md-silver-divider-glow: 12px;
+
+}
+
+
+/* ==========================================================
+   02 — CINEMATIC SILVER TYPOGRAPHY
+   ========================================================== */
+
+@supports (background-clip: text) or
+          (-webkit-background-clip: text) {
+
+    #home h1 {
+
+        background-image: linear-gradient(
+
+            110deg,
+
+            #777777,
+
+            #aaaaaa,
+
+            #ffffff,
+
+            #aaaaaa,
+
+            #777777,
+
+            #cccccc
+
+        ) !important;
+
+        background-size: 100% 100% !important;
+
+        background-repeat: no-repeat !important;
+
+        background-clip: text !important;
+
+        -webkit-background-clip: text !important;
+
+        color: transparent !important;
+
+        -webkit-text-fill-color: transparent !important;
+
+        text-shadow: none !important;
+
+    }
+
+}
+
+
+/* ==========================================================
+   03 — ILLUMINATED SECTION FOUNDATION
+   ========================================================== */
+
+:is(
+
+    #about,
+
+    #md-overview,
+
+    #skills,
+
+    #md-philosophy,
+
+    #projects,
+
+    #md-storyline-invitation,
+
+    #contact
+
+) {
+
+    position: relative;
+
+}
+
+
+/* ==========================================================
+   04 — ILLUMINATED SILVER DIVIDERS
+   ========================================================== */
+
+.md-silver-divider {
+
+    position: absolute !important;
+
+    top: 0;
+
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    width: var(--md-silver-divider-width);
+
+    max-width: 1100px;
+
+    height: 1px;
+
+    padding: 0 !important;
+
+    margin: 0 !important;
+
+    border: none !important;
+
+    background: linear-gradient(
+
+        90deg,
+
+        transparent 0%,
+
+        #292929 15%,
+
+        #777777 35%,
+
+        #d0d0d0 50%,
+
+        #777777 65%,
+
+        #292929 85%,
+
+        transparent 100%
+
+    );
+
+    opacity: var(--md-silver-divider-opacity);
+
+    box-shadow:
+
+        0 0 var(--md-silver-divider-glow)
+
+        rgba(230, 230, 230, 0.08);
+
+    pointer-events: none !important;
+
+    z-index: 2;
+
+}
+
+
+/* ==========================================================
+   05 — MOBILE RESPONSIVENESS
+   ========================================================== */
+
+@media (max-width: 760px) {
+
+    .md-silver-divider {
+
+        max-width: 85%;
+
+    }
+
+}
+
+
+/* ==========================================================
+   06 — ACCESSIBILITY
+   ========================================================== */
+
+@media (forced-colors: active) {
+
+    #home h1 {
+
+        background: none !important;
+
+        color: CanvasText !important;
+
+        -webkit-text-fill-color: CanvasText !important;
+
+    }
+
+    .md-silver-divider {
+
+        background: CanvasText;
+
+        box-shadow: none;
+
+    }
+
+}
+
+
+@media print {
+
+    #home h1 {
+
+        background: none !important;
+
+        color: #000000 !important;
+
+        -webkit-text-fill-color: #000000 !important;
+
+    }
+
+    .md-silver-divider {
+
+        display: none;
+
+    }
+
+}
+
+
+/* ==========================================================
+   END — MEHRANDITTOR V3.0 ALPHA R4.0
+   CINEMATIC SILVER IDENTITY
+   ========================================================== */
